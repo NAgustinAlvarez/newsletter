@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-Green: hsl(159, 69%, 38%);
+  --color-Rose-50: hsl(20, 50%, 98%);
+  --color-Blue-800: hsl(234, 29%, 20%);
+  --color-Blue-700: hsl(235, 18%, 26%);
+  --color-Grey: hsl(0, 0%, 58%);
+  --color-White: hsl(0, 0%, 100%);
+  --color-Red: hsl(4, 100%, 67%);
+  --breakpoint-desktop: 1440px;
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/Roboto-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/Roboto-Bold.ttf") format("truetype");
+}
+
+body {
+  font-family: Roboto;
+  color: var(--color-Blue-800);
+  background-color: var(--color-Rose-100);
+}
